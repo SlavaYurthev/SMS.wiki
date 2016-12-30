@@ -1,6 +1,6 @@
 [In English](https://github.com/SlavaYurthev/SMS/wiki#sms-smsclub)
 
-[In Russian](https://github.com/SlavaYurthev/SMS/wiki#%D0%A1%D0%9C%D0%A1-smsclub)
+[На русском](https://github.com/SlavaYurthev/SMS/wiki#%D0%A1%D0%9C%D0%A1-smsclub)
 
 ***
 
