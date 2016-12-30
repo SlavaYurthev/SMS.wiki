@@ -10,6 +10,8 @@ For usage, after installation need to setup variables.
 
 ### Variables
 
+Go to the SY->SMS->Variables, press on "Add new Variable" and:
+
 * Choose the model
 * Choose the name
 * Choose the code (will be like {{var code}})
