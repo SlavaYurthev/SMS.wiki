@@ -19,7 +19,7 @@ Go to the SY->SMS->Variables, press on "Add new Variable" and:
 
 [Paths list by default](https://github.com/SlavaYurthev/SMS/wiki/Variables)
 
-After that step you can use variables in your templates, and send messages by automaticaly and half-automaticaly mode.
+After that step you can use variables in your templates (like `{{var code_of_variable}}`), and send messages by automaticaly and half-automaticaly mode.
 
 ***
 
