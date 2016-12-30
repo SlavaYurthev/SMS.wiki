@@ -1,10 +1,23 @@
-In English
+[In English](https://github.com/SlavaYurthev/SMS/wiki#sms-smsclub)
 
 [In Russian](https://github.com/SlavaYurthev/SMS/wiki#%D0%A1%D0%9C%D0%A1-smsclub)
 
 ***
 
-SMS (SMSCLUB)
+## SMS (SMSCLUB)
+
+For usage, after installation need to setup variables.
+
+### Variables
+
+* Choose the model
+* Choose the name
+* Choose the code (will be like {{var code}})
+* Select the path (child objects exploded by "/" for example shipping_address/firstname)
+
+[Paths list by default](https://github.com/SlavaYurthev/SMS/wiki/Variables)
+
+After that step you can use variables in your templates, and send messages by automaticaly and half-automaticaly mode.
 
 ***
 
